@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KateringPro — Katering Harian & Acara</title>
+<meta name="description" content="Nasi box, tumpeng, snack box, prasmanan, dan aqiqah. Hitung estimasi biaya dan minta penawaran langsung dari ponsel.">
+<meta name="theme-color" content="#FFF7EC">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KateringPro — Katering Harian & Acara">
+<meta property="og:description" content="Hitung estimasi biaya dan minta penawaran langsung dari ponsel.">
+<meta property="og:image" content="img/hero-tumpeng.webp">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/ikon-192.png">
+<link rel="preconnect" href="https://script.google.com">
+<link rel="preload" href="font/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/hero-tumpeng.webp" as="image">
+<link rel="stylesheet" href="css/responsif.css?v=1.0.1">
+<link rel="stylesheet" href="css/katering.css?v=1.0.1">
+<link rel="stylesheet" href="css/publik.css?v=1.0.1">
+<script defer src="js/config.js"></script>
+<script defer src="js/ikon.js?v=1.0.1"></script>
+<script defer src="js/responsif.js?v=1.0.1"></script>
+<script defer src="js/inti.js?v=1.0.1"></script>
+<script defer src="js/komponen.js?v=1.0.1"></script>
+<script defer src="js/publik.js?v=1.0.1"></script>
+</head>
+<body class="publik">
+<div class="pengumuman" id="pengumuman" hidden></div>
+<header class="nav-atas"><div class="wadah">
+  <a class="merek terang" href="index.html"><i><svg class="ik" aria-hidden="true"><use href="#i-chef-hat"/></svg></i><b data-usaha>KateringPro</b></a>
+  <nav aria-label="Navigasi"><a href="#paket" data-ke="paket">Paket Menu</a><a href="#cara" data-ke="cara">Cara Pesan</a><a href="#area" data-ke="area" hidden>Area Layanan</a></nav>
+  <a class="btn primer" href="#penawaran" data-ke="penawaran">Minta Penawaran</a>
+</div></header>
+<main>
+<section class="hero"><div class="wadah">
+  <div>
+    <span class="lencana kuning" id="hero-lencana" hidden style="min-height:32px;font-size:13px"></span>
+    <h1 id="hero-judul">Sajian Hangat untuk<br><em>Acara & Harian</em><br>Tanpa Ribet.</h1>
+    <p id="hero-teks">Dari nasi box rapat kantor, tumpeng syukuran, sampai prasmanan pernikahan. Takaran bahan terukur, jadwal kirim jelas, dan progres bisa dipantau lewat tautan klien.</p>
+    <div class="baris bungkus aksi-hero"><a class="btn primer tinggi" href="#hitung" data-ke="hitung"><svg class="ik" aria-hidden="true"><use href="#i-calculator"/></svg>Hitung Estimasi</a><a class="btn angkat tinggi" href="#paket" data-ke="paket">Lihat Paket Menu</a></div>
+  </div>
+  <div class="piring"><div class="cakram"><img src="img/hero-tumpeng.webp" alt="Tumpeng nasi kuning lengkap dengan lauk" width="640" height="640" fetchpriority="high"></div><div class="stiker" id="hero-mulai" hidden></div><div class="bukti" id="hero-bukti" hidden></div></div>
+</div></section>
+<section class="pita-kategori"><div class="wadah"><h2><svg class="ik besar" aria-hidden="true"><use href="#i-utensils-crossed"/></svg>Pilih Kategori Sajian</h2><div class="chip-baris" id="kategori"><button type="button" class="chip aktif">Semua</button></div></div></section>
+<section class="seksi" id="paket"><div class="wadah"><h2>Paket Menu</h2><p class="sub">Harga per porsi, untuk harian maupun acara besar.</p><div class="grid g3" id="daftar-paket" style="gap:24px"><div class="kerangka blok" style="height:330px"></div><div class="kerangka blok" style="height:330px"></div><div class="kerangka blok" style="height:330px"></div></div></div></section>
+<section class="seksi merah" id="hitung"><div class="wadah"><h2>Hitung Estimasi Biaya Acara</h2><div class="hitung"><form class="kartu angkat pad" id="kalkulator" style="padding:28px"></form><div class="ringkas" id="ringkas" aria-live="polite"></div></div></div></section>
+<section class="seksi" id="promo" hidden></section>
+<section class="seksi" id="cara"><div class="wadah"><h2>4 Langkah Mudah Memesan</h2><div class="grid g4 langkah-grid" style="gap:20px">
+  <div class="kartu angkat pad"><div class="nomor">1</div><h3>Minta Penawaran</h3><p class="redup">Pilih menu dan jumlah porsi lewat kalkulator atau formulir.</p></div>
+  <div class="kartu angkat pad"><div class="nomor">2</div><h3>Kunci Jadwal & DP</h3><p class="redup">Terima tautan Portal Klien untuk bayar DP dan unduh invoice PDF.</p></div>
+  <div class="kartu angkat pad"><div class="nomor">3</div><h3>Dimasak Hari Itu</h3><p class="redup">Dapur memproduksi sesuai takaran resep standar pada hari acara.</p></div>
+  <div class="kartu angkat pad"><div class="nomor">4</div><h3>Diantar & Difoto</h3><p class="redup">Kurir mengantar lengkap dengan foto serah terima dan cek alat.</p></div>
+</div></div></section>
+<section class="seksi krem2" id="area" hidden></section>
+<section class="seksi krem2" id="kata" hidden></section>
+<section class="seksi" id="tanya" hidden></section>
+<section class="seksi" id="penawaran" style="border-bottom:0"><div class="wadah" style="max-width:850px"><div class="kartu angkat pad" style="padding:34px"><h2 style="margin-bottom:4px">Minta Penawaran Cepat</h2><p class="redup" style="margin-bottom:22px">Isi detail acara Anda. Tim kami mengirim penawaran resmi lewat WhatsApp.</p><form id="form-tawar" class="form" novalidate></form></div></div></section>
+</main>
+<footer class="kaki-situs"><div class="wadah" id="kaki"><div><b class="merek"><i><svg class="ik" aria-hidden="true"><use href="#i-chef-hat"/></svg></i><span data-usaha>KateringPro</span></b></div></div></footer>
+<div id="toast" class="toast-wadah" aria-live="polite"></div>
+</body>
+</html>
