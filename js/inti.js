@@ -1,7 +1,7 @@
 /* inti.js — klien API, format Indonesia, dan alat kecil yang dipakai semua halaman */
 (function (W, D) {
   'use strict';
-  var CFG = W.KONFIG || {}, U = MR.U, UI = MR.UI, KP = W.KP = { versi: '1.0.1' };
+  var CFG = W.KONFIG || {}, U = MR.U, UI = MR.UI, KP = W.KP = { versi: '1.1.0' };
   MR.Pref.awalan = 'kp_'; MR.logo = 'img/logo.svg'; MR.garisPemuat = 'M0 24h40c10 0 10-14 22-14s12 14 24 14 12-14 24-14 12 14 24 14h46';
   var e = KP.e = U.e, ik = KP.ik = function (n, k) { return '<svg class="ik' + (k ? ' ' + k : '') + '" aria-hidden="true"><use href="#i-' + n + '"/></svg>'; };
   UI.ikon = function (n) { return ik(n); }; MR.ikonTutup = ik('x');

@@ -1,4 +1,4 @@
-# Panduan Instalasi KateringPro v1.0.1
+# Panduan Instalasi KateringPro v1.1.0
 
 Kerjakan di laptop. Waktu sekitar 45–60 menit. Yang diperlukan: akun Google, akun GitHub, berkas `kateringpro.zip`, dan 19 berkas backend.
 
@@ -39,7 +39,7 @@ Kerjakan di laptop. Waktu sekitar 45–60 menit. Yang diperlukan: akun Google, a
    ```bash
    git init
    git add .
-   git commit -m "KateringPro v1.0.1"
+   git commit -m "KateringPro v1.1.0"
    git branch -M main
    git remote add origin https://github.com/USERNAME/kateringpro.git
    git push -u origin main
@@ -63,6 +63,14 @@ Kerjakan di laptop. Waktu sekitar 45–60 menit. Yang diperlukan: akun Google, a
 - **CS AI**: ambil kunci di <https://aistudio.google.com/apikey>. Di aplikasi: **Pengaturan → CS AI** → tempel → simpan → pilih model → **Uji**.
 - **Printer thermal**: **Pengaturan → Kuitansi & Printer**. Bluetooth langsung di Chrome/Edge (Android, laptop); iPhone memakai dialog cetak.
 - **Pasang di HP**: Android Chrome → ⋮ → **Instal aplikasi**. iPhone Safari → **Bagikan** → **Tambahkan ke Layar Utama**.
+
+## Mengubah halaman depan (meja putar)
+
+- **Judul, lencana, dan paragraf pembuka**: di aplikasi, **Pengaturan → Halaman Publik**.
+- **Nama paket, harga, minimal porsi**: menu **Menu & Resep**. Sajian yang tidak punya menu aktif otomatis tidak tampil di meja.
+- **Kalimat, warna latar, dan sajian yang terbuka pertama**: berkas `js/sajian.js`, lalu naikkan `VERSI` di `sw.js` dan push.
+- **Gambar saat tautan dibagikan** (WhatsApp, Facebook): `img/bagikan.jpg`. Agar muncul, ganti `content="img/bagikan.jpg"` di `index.html` dengan alamat lengkap, mis. `https://USERNAME.github.io/kateringpro/img/bagikan.jpg`.
+- Perangkat lama, mode hemat data, dan pengguna yang mematikan animasi mendapat versi gambar, bukan 3D.
 
 ## Mode demo
 
@@ -92,6 +100,7 @@ Tidak ada rahasia di kode, Google Sheets, atau GitHub. Jangan membagikan spreads
 
 ## Memperbarui aplikasi
 
+- **Dari versi 1.0.x ke 1.1.0**: backend tidak berubah. Ekstrak ZIP baru, timpa isi folder proyek lama **kecuali `js/config.js`**, lalu `git add .` → `git commit -m "v1.1.0"` → `git push`.
 - **Backend berubah**: tempel berkas baru → **Deploy** → **Kelola deployment** → ikon pensil → **Versi baru** → **Deploy**. URL `/exec` tetap sama.
 - **Frontend berubah**: naikkan `VERSI` di `sw.js`, lalu `git add .` → `git commit -m "pembaruan"` → `git push`.
 

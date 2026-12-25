@@ -5,7 +5,8 @@ Berjalan di GitHub Pages dan berkomunikasi dengan backend Google Apps Script lew
 
 | Berkas | Isi |
 |---|---|
-| `index.html` | Halaman publik: paket menu, kalkulator, form penawaran, chat CS |
+| `index.html` | Halaman publik: meja putar 3D, paket menu, kalkulator, form penawaran, chat CS |
+| `js/sajian.js` | Teks, warna, dan sajian pembuka meja putar di halaman publik. Boleh diubah |
 | `portal.html` | Portal klien, dibuka lewat tautan privat |
 | `app.html` | Aplikasi staf, bisa dipasang di HP (PWA) |
 | `js/config.js` | **Satu-satunya berkas yang perlu diisi:** alamat `/exec` Apps Script |

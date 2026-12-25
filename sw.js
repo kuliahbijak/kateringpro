@@ -1,8 +1,8 @@
 /* sw.js — aplikasi terbuka instan dan tetap tampil saat sinyal putus.
  * Naikkan VERSI setiap kali Anda mengubah berkas frontend. Data dari Apps Script TIDAK pernah disimpan di sini. */
-const VERSI = 'kateringpro-1.0.1', V = '?v=1.0.1';
-const ASET = ['./app.html', './index.html', './portal.html', './manifest.json', './css/responsif.css' + V, './css/katering.css' + V, './css/publik.css' + V, './font/bricolage.woff2', './font/jakarta.woff2', './img/logo.svg', './img/ikon-192.png']
-  .concat(['ikon', 'responsif', 'inti', 'data', 'komponen', 'hal-uang', 'hal-pesanan', 'hal-operasional', 'hal-lapangan', 'hal-atur', 'app', 'publik', 'portal', 'struk-engine', 'struk-printer', 'struk-ui', 'vendor/qrcode'].map(n => './js/' + n + '.js' + V));
+const VERSI = 'kateringpro-1.1.0', V = '?v=1.1.0';
+const ASET = ['./app.html', './index.html', './portal.html', './manifest.json', './css/responsif.css' + V, './css/katering.css' + V, './css/publik.css' + V, './css/panggung.css' + V, './font/bricolage.woff2', './font/jakarta.woff2', './img/logo.svg', './img/ikon-192.png']
+  .concat(['ikon', 'responsif', 'inti', 'data', 'komponen', 'hal-uang', 'hal-pesanan', 'hal-operasional', 'hal-lapangan', 'hal-atur', 'app', 'publik', 'panggung', 'sajian', 'portal', 'struk-engine', 'struk-printer', 'struk-ui', 'vendor/qrcode'].map(n => './js/' + n + '.js' + V));
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSI).then(c => Promise.all(ASET.map(a => c.add(new Request(a, { cache: 'reload' })).catch(() => { })))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('kateringpro-') && x !== VERSI).map(x => caches.delete(x)))).then(() => self.clients.claim())); });
 const simpan = (req, res) => { if (res && res.ok) { const s = res.clone(); caches.open(VERSI).then(c => c.put(req, s)); } return res; };
